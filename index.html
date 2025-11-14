@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"  />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><a href="#">MY BRAND</a></div>
+        <ul class="nav-links" id="navLinks">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">CONTACT</a></li>
+        <li><a href="#">CLOSET</a></li>
+        <li><a href="#">FRANCHISES</a></li>
+        </ul>
+    </nav>
+
+    <div class="hamburger" id="hamburger2">
+    <i class="fa-solid fa-bars" ></i>
+    </div>
+
+
+    <section class="hero">
+     <div class="hero-content">
+        <h1>Welcome To Coffee Pakistan</h1>
+        <p>Coffee So Good, Your Taste Buds Will Love It</p>
+        <a href="#" class="button">Explore</a>
+     </div>
+    </section>
+
+
+
+</body>
+<script>
+ 
+  const hamburger = document.getElementById('hamburger2');
+ const   navlinks = document.getElementById('navLinks');
+
+
+  hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+
+</script>
+</html>
